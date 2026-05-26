@@ -1,0 +1,187 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+  font-family:Arial, sans-serif;
+  min-height:100vh;
+  overflow-x:hidden;
+}
+
+header{
+  text-align:center;
+  padding:20px;
+}
+
+header h1{
+  font-size:38px;
+  margin-bottom:10px;
+  color:#38bdf8;
+}
+
+header p{
+  color:#cbd5e1;
+}
+
+.controls{
+  width:95%;
+  margin:auto;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:12px;
+  padding:20px;
+  background:#1e293b;
+  border-radius:14px;
+}
+
+button{
+  border:none;
+  padding:12px 18px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:bold;
+  transition:0.3s;
+  color:white;
+}
+
+button:hover{
+  transform:translateY(-2px);
+}
+
+#generate{
+  background:#0ea5e9;
+}
+
+#bubble{
+  background:#ef4444;
+}
+
+#selection{
+  background:#f59e0b;
+}
+
+#insertion{
+  background:#10b981;
+}
+
+#merge{
+  background:#8b5cf6;
+}
+
+#quick{
+  background:#ec4899;
+}
+
+label{
+  display:flex;
+  align-items:center;
+  font-weight:bold;
+  gap:8px;
+}
+
+input[type="range"]{
+  cursor:pointer;
+}
+
+#array-container{
+  width:95%;
+  height:85vh;
+  margin:30px auto;
+  display:flex;
+  align-items:flex-end;
+  justify-content:center;
+  gap:2px;
+  border:2px solid #334155;
+  border-radius:12px;
+  padding:10px;
+  background:#111827;
+}
+
+.bar{
+  background:#38bdf8;
+  transition:
+  height 0.2s ease,
+  background 0.2s ease;
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  color:white;
+  font-size:10px;
+  font-weight:bold;
+  border-radius:4px 4px 0 0;
+}
+
+.info-panel{
+  width:95%;
+  margin:20px auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:#1e293b;
+  padding:20px;
+  border-radius:14px;
+  border:1px solid #334155;
+}
+
+.card h2{
+  color:#38bdf8;
+  margin-bottom:15px;
+}
+
+.card p{
+  margin:8px 0;
+  color:#e2e8f0;
+}
+
+.legend{
+  display:flex;
+  flex-wrap:wrap;
+  gap:15px;
+  margin-top:10px;
+}
+
+.legend-item{
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+
+.color-box{
+  width:20px;
+  height:20px;
+  border-radius:4px;
+}
+
+.footer{
+  text-align:center;
+  padding:30px;
+  color:#94a3b8;
+}
+
+@media(max-width:768px){
+
+  .controls{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  button{
+    width:220px;
+  }
+
+  #array-container{
+    height:55vh;
+  }
+
+  .bar{
+    font-size:0;
+  }
+}
